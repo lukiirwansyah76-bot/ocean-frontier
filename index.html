@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#061b30">
+<title>OCEAN FRONTIER | LUKI DIGITAL VISION</title>
+</head>
+<body>
+<div id="game">
+  <div id="hud">
+    <div class="brand">◈ OCEAN FRONTIER <small>LUKI DIGITAL VISION</small></div>
+    <div class="stats">
+      ❤️ <b id="hp">100</b> &nbsp;
+      🪙 <b id="coins">0</b><br>
+      🐟 <b id="fish">0</b> &nbsp;
+      🧰 <b id="parts">0</b>
+    </div>
+    <div id="mission">Jelajahi samudra dan temukan harta karun.</div>
+  </div>
+
+  <div id="menu">
+    <div class="panel">
+      <div class="eyebrow">LUKI DIGITAL VISION PRESENTS</div>
+      <h1>OCEAN<br>FRONTIER</h1>
+      <p>Jelajahi lautan luas. Bangun armada. Taklukkan samudra.</p>
+      <div class="modes">
+        <button data-mode="explore">🧭 EKSPEDISI</button>
+        <button data-mode="battle">⚓ PERANG KAPAL</button>
+        <button data-mode="fishing">🎣 MEMANCING</button>
+        <button data-mode="survival">🌊 SURVIVAL</button>
+      </div>
+      <button id="start">MULAI BERLAYAR</button>
+      <small>Versi 0.1 • 3D Offline Prototype</small>
+    </div>
+  </div>
+
+  <div id="controls">
+    <div class="pad">
+      <span></span><button data-key="w">▲</button><span></span>
+      <button data-key="a">◀</button>
+      <button data-key="s">▼</button>
+      <button data-key="d">▶</button>
+    </div>
+    <div class="actions">
+      <button id="action">AKSI</button>
+      <button id="fire">MERIAM</button>
+    </div>
+  </div>
+  <button id="pause">Ⅱ</button>
+  <div id="message"></div>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
