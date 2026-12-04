@@ -138,7 +138,6 @@ function applyBoatLevel(){
  });
  player.scale.setScalar(1+(boatLevel-1)*.035);
 }
-applyBoatLevel();
 
 player.position.set(0,0,0);
 scene.add(player);
@@ -205,6 +204,7 @@ let saved={};
 try{saved=JSON.parse(localStorage.getItem(SAVE_KEY)||'{}')||{};}catch(e){}
 let hp=saved.hp??100,coins=saved.coins??0,fish=saved.fish??0,parts=saved.parts??0;
 let boatLevel=saved.boatLevel??1;
+applyBoatLevel();
 let daily=saved.dailyDate===today?(saved.daily||{}):{};
 daily={crates:daily.crates||0,fish:daily.fish||0,enemies:daily.enemies||0,loginClaimed:daily.loginClaimed||false,questClaimed:daily.questClaimed||false};
 let speed=0;
